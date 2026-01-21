@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Alice's Virtual Kitchen</title>
+        <link rel="icon" type="image/x-icon" href="Images/Logo/Logo_Green_White.png">
+        <link rel="stylesheet" type="text/css" href="styles.css">
+        <script defer src="my_javascript.js"></script>
+    </head>
+
+    <body>
+         
+        <header>
+            <!-- Page Title -->
+            <h1>Alice's Virtual Kitchen</h1>
+            <!-- Logo -->
+            <img src="Images/Logo/Logo_Green_White.png" width="10%" height="10%">
+        </header>
+
+        <!-- Fixed element to Navigate between pages-->
+        <nav><ul class="navBar">
+            <li><a class="active" href="main.html">Home</a></li>
+            <li class="dropdown"><a href="recipesMain.html" class="dropbtn">Recipes</a>
+                <div class="dropdown-content">
+                    <a href="recipe1_roastChicken.html">Roast Chicken</a>
+                    <a href="recipe2_panSteak.html">Pan Steal</a>
+                    <a href="recipe3_pepperedLemonChicken.html">Peppered Lemon Chicken</a>
+                </div>
+            </li>
+            <li><a href="info.html">About Us</a></li>
+            <li class="Contact-Us-Nav"><a href="contact.html">Contact Us</a></li>
+        </ul></nav>
+
+        <main class="row">        
+            <section class="Main_Column column_Mid">
+                <section class="box_outline Main_Description">
+                    <!-- Title -->
+                    <h2>About The Cookery</h2>
+                    <!-- Small Info Section -->
+                    <article>
+                        <!-- Into -->
+                        <p>Hello, I'm Alice and I've been running this bakery for over 5 years.</p>
+                        <p>This bakery was set up in 1982 by my grandparents, 
+                            and my parents took over in 2000.</p>
+                        <p>In 2025, this website was made so we could spread our recipes to the World!</p>
+                    </article><br>
+                    <!-- Origin -->
+                    <article>
+                        <p>The recipes are a mix between the styles of East London and Essex which was then 
+                            mixed with Oxfordshire poshness</p>
+                        <p>to create an amazing mix between low-cost and simple recipes with great tastes!</p>
+                    </article>
+                </section><br>
+
+                <!-- Small Contact Section -->
+                <article class="box_outline Main_Description">
+                    <!-- Heading -->
+                    <h3>Contact Us</h3>
+                    <!-- Addresses -->
+                    <address>
+                        Alice Hicks ID: 240153885<br>
+                        240153885@aston.ac.uk
+                    </address>
+                    <!-- Link to Contact Page -->
+                    <p>Or go to our Contact Page to make bookings for Private Cooking Lessons or other requests</p>
+                    <form action="contact.html" class="paddingLR">
+                        <input type="submit" value="Contact Page">
+                    </form>             
+                </article><br>
+
+                <!-- Recipe 2 -- Pan Fried Steak -->
+                <article class="Main_Description box_outline recipes_main">
+                    <!-- Title -->
+                    <h2>Pan Fried Steak</h2>
+                    <!-- Body -->
+                    <div class="RM_Box_Text">
+                        <!-- Demo Image -->
+                        <img src="Images/medium-rare-steak-shutterstock_706040446.jpg" 
+                            alt="Medium Rare Steak (Image Credit: 'Timolina/Shutterstock')" 
+                            width="200" height="160" style="border-radius: 10px;">
+                        <!-- Recipe Into -->
+                        <p>The <em><strong>Best</strong></em> Medium-Rare Steak Around: The Perfect Balance of Cow Juice, 
+                            Flavor, and Tenderness. This recipe is ideal for beginners and experts a like.</p>
+                        <p>By following our simple steps, you’ll be able to create a steak that 
+                            rivals the finest steakhouses, right in your own kitchen.</p>
+                    </div><br>
+                    <!-- Sign Up Button -->
+                    <form action="recipe2_panSteak.html"><input type="submit" value="               Go to Recipe              "></form><br>
+                </article>
+            </section>
+
+            
+            <!-- Side Bar - Showcased Recipes -->
+            <section class="Main_Column column_Side">
+                <!-- Go to Recipes Tab -->
+                <section class="recipes box_outline">
+                    <!-- Title -->
+                    <h2>Recipes</h2>
+                    <!-- Text -->
+                    <p>Don't forget to check out our full list of Recipes</p>
+                    <!-- Link -->
+                    <form action="recipesMain.html">
+                        <input type="submit" value="           Go to Recipes            ">
+                    </form><br>
+                </section><br>
+
+                <!-- Peppered Lemon Fried Chicken -->
+                <article class="recipes box_outline">
+                    <!-- Text -->
+                    <h2>Peppered Lemon Fried Chicken</h2>
+                    <!-- Demo Image of Food -->
+                    <img src="Images/Lemon-Chicken-and-Asparagus-Get-Inspired-Everyday-13.jpg" 
+                        alt="Peppered Lemon Fried Chicken (Image Credit: 'https://getinspiredeveryday.com/')">
+                    <!-- Description -->
+                    <p>Juicy Lemon Breasts perfectly seasoned for a sensational taste. Simple, 
+                        quick and easy to make: perfect for cooking beginner.</p>
+                    <p>With simple instruction and easy-to-get ingredients, create an amazing 
+                        alternative to takeout, for those days you can't be asked.</p>
+                    <!-- Go to Recipe Button -->
+                    <form action="recipe3_pepperedLemonChicken.html">
+                        <input type="submit" value="           Go to Recipe!            ">
+                    </form><br>
+                </article>
+            </section>
+            
+        </main>
+        <!-- Footer -->
+        <footer>
+            <p>Alice Hicks @2025</p>
+            <p>ID: 240153885</p>
+        </footer>
+    </body>
+</html>

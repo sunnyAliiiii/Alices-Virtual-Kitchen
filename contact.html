@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Alice's Virtual Kitchen</title>
+        <link rel="icon" type="image/x-icon" href="Images/Logo/Logo_Green_White.png">
+        <link rel="stylesheet" type="text/css" href="styles.css">
+        <script defer src="my_javascript.js"></script>
+    </head>
+
+    <body>
+        <header>
+            <!-- Title -->
+            <h1>Alice's Virtual Kitchen</h1>
+            <!-- Logo -->
+            <img src="Images/Logo/Logo_Green_White.png" width="10%" height="10%">
+        </header>
+        
+        <!-- Fixed element to Navigate between pages-->
+        <nav><ul class="navBar">
+            <li><a href="main.html">Home</a></li>
+            <li class="dropdown"><a href="recipesMain.html" class="dropbtn">Recipes</a>
+                <div class="dropdown-content">
+                    <a href="recipe1_roastChicken.html">Roast Chicken</a>
+                    <a href="recipe2_panSteak.html">Pan Fried Steak</a>
+                    <a href="recipe3_pepperedLemonChicken.html">Peppered Lemon Chicken</a>
+                </div>
+            </li>
+            <li><a href="info.html">About Us</a></li>
+            <li class="Contact-Us-Nav"><a href="contact.html" class="active">Contact Us</a></li>
+
+        </ul></nav>
+
+        <main>
+            <!-- Please note that the 'mailTo' tag is inside 'my_javascript.js'-->
+            <form class="contactDescription Main_Description box_outline" style="font-size: smaller;">
+                <!-- Title -->
+                <h1>Get In Touch</h1>
+
+                <!-- Contacts -->
+                <div>
+                    <!-- Text -->
+                    <p><em>**Must input a method to contact you back</em></p>
+                    <!-- Emails -->
+                    <label for="email">
+                        <input id="email" name="email" type="email" placeholder="Email">
+                    </label>
+                    <label for="confirmEmail">
+                        <input id="confirmEmail" name="confirmEmail" type="email" placeholder="Confirm Email">
+                    </label>
+                    <!-- Phone Number -->
+                    <label for="pNumber"><input id="pNumber" name="pNumber" type="text" placeholder="Phone Number"></label>
+                </div><br><br>
+
+                <!-- Email Subject Input -->
+                <label for="emailSubject">
+                    <input id="emailSubject" name="emailSubject" type="text" 
+                        placeholder="**Email Subject" style="width: 50%; height: 25px; " required>
+                </label><br><br>
+
+                <!-- Email Body -->
+                <label for="emailBody">
+                    <textarea id="emailBody" name="emailBody" type="text"
+                    rows="4" cols="50" style="width: 50%; height:200px" required>**Email Body</textarea>
+                </label>
+
+                <!-- Date and Time input -->
+                <div>
+                    <!-- Text -->
+                    <p><em>(Must use when creating appointment)</em></p>
+                    <!-- Date Input -->
+                    <label for="appTime">
+                        <input type="datetime-local" id="appTime" name="appTime"
+                        min="2025-02-15T00:00" max="2025-12-31T23:59" 
+                        style="width: 20%; height: 20px;"/>
+                    </label>
+                </div><br><br>
+
+                <!-- Submit Button -->
+                <input id="sendEmail" type="button" 
+                    onclick="validateForm()" value="Send Email" 
+                    style="width: 20%; height: 25px;"><br><br>
+                <!-- Page Info -->
+                <p><em>*Please note this will open your Mail Application.</em></p>
+                <p><em>** required</em></p>
+            </form>
+        </main>
+        <!-- Footer -->
+        <footer>
+            <p>Alice Hicks @2025</p>
+            <p>ID: 240153885</p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Alice's Virtual Kitchen</title>
+        <link rel="icon" type="image/x-icon" href="Images/Logo/Logo_Green_White.png">
+        <link rel="stylesheet" type="text/css" href="styles.css">
+        <script defer src="my_javascript.js"></script>
+    </head>
+
+    <body>
+         
+        <header>
+            <!-- Page Title -->
+            <h1>Alice's Virtual Kitchen</h1>
+            <!-- Logo -->
+            <img src="Images/Logo/Logo_Green_White.png" width="10%" height="10%">
+        </header>
+
+        <!-- Fixed element to Navigate between pages-->
+        <nav><ul class="navBar">
+            <li><a href="main.html">Home</a></li>
+            <li class="dropdown"><a href="recipesMain.html" class="dropbtn">Recipes</a>
+                <div class="dropdown-content">
+                    <a href="recipe1_roastChicken.html">Roast Chicken</a>
+                    <a href="recipe2_panSteak.html">Pan Fried Steak</a>
+                    <a href="recipe3_pepperedLemonChicken.html">Peppered Lemon Chicken</a>
+                </div>
+            </li>
+            <li><a href="info.html" class="active">About Us</a></li>
+            <li class="Contact-Us-Nav"><a href="contact.html">Contact Us</a></li>
+        </ul></nav>
+
+        <main>
+            <!-- Recipe 1 -- Roast Chicken -->
+            <section class="Description box_outline">
+                <!-- Title -->
+                <h2 class="paddingLR">About Us</h2>
+                <!-- Cookery Address -->
+                <details class="paddingLR">
+                    <summary><b>Cookery Address</b></summary>
+                    <address class="paddingLR">
+                        Combe Cookery 12,<br>
+                        Church Walk,<br>
+                        Combe,<br>
+                        Witney,<br>
+                        Oxfordshire<br>
+                        OX29 8NT
+                    </address><br>
+                </details>
+                <!-- Description -->
+                <section>
+                    <!-- Into -->
+                    <article>
+                        <p>Hello, I'm Alice and I've been running this bakery for over 5 years.</p>
+                        <p>This bakery was set up in 1982 by my grandparents, 
+                            and my parents took over in 2000.</p>
+                        <p>To contact us, either send a letter to the above address or message us</p>
+                        <!-- Button -->
+                        <form action="contact.html" class="paddingLR"><input type="submit" value="Here"></form><br>
+                    </article><br>
+                    <!-- Origin -->
+                    <article>
+                        <p>The recipes are a mix between the styles of East London and Essex which was then 
+                            mixed with Oxfordshire poshness</p>
+                        <p>to create an amazing mix between low-cost and simple recipes with great tastes!</p>
+                        <br>
+                        <p>Our Signature Dishes are: Peppered Lemon Chicken and Pan Fried Steak.</p>
+                        <!-- Buttons -->
+                        <div class="RM_Box_Text">
+                            <form action="recipe3_pepperedLemonChicken.html"><input type="submit" value="Peppered Lemon Chicken"></form>
+                            <form action="recipe2_panSteak.html"><input type="submit" value="Pan Fried Steak"></form><br>
+                        </div>
+                    </article>
+                </section>
+            </section>
+        </main>
+        <!-- Footer -->
+        <footer>
+            <p>Alice Hicks @2025</p>
+            <p>ID: 240153885</p>
+        </footer>
+    </body>
+</html>
